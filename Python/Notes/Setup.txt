@@ -1,0 +1,13 @@
+To setup conda env use cmd: -conda create -p venv python==3.14.8
+To Activate it use : conda activate venv/  
+After this it may reuqire u to install : pip install ipykernel( provide kernel to jupyter notebook which is resposible for executing python code)
+
+the ways to install env
+1.using python
+python -m venv myenv 
+myenv/scripts/activate
+
+2.using virtualenv
+
+pip install virtualenv
+virtualenv -p python3 virtual_env
